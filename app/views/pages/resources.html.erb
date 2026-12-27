@@ -1,0 +1,53 @@
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Vedavaag Financial Insurance Broking Services Pvt. Ltd. (VIBS)</span>
+    <h1>Resources & calculators</h1>
+    <p>Understand common insurance terms and explore an illustrative coverage-gap calculation.</p></div>
+</section>
+<section class="page-section">
+  <div class="container">
+    <div class="panel"><h2>Illustrative life cover gap</h2>
+      <p class="lead">Enter hypothetical figures to estimate the difference between listed obligations and existing
+        resources. This is a calculation tool, not a policy recommendation.</p>
+      <div class="calculator">
+        <form id="calculator">
+          <div class="field"><label for="expenses">Annual household expenses
+            (₹)</label><input id="expenses" type="number" min="0" max="1000000000" step="1" value="600000" required>
+          </div>
+          <div class="field"><label for="years">Number of years to
+            include</label><input id="years" type="number" min="0" max="100" step="1" value="10" required></div>
+          <div class="field"><label for="liabilities">Outstanding liabilities
+            (₹)</label><input id="liabilities" type="number" min="0" max="1000000000" step="1" value="1000000" required>
+          </div>
+          <div class="field"><label for="resources">Available savings and existing life cover
+            (₹)</label><input id="resources" type="number" min="0" max="1000000000" step="1" value="2000000" required>
+          </div>
+          <button class="button" type="submit">Calculate gap</button>
+        </form>
+        <div class="result" role="status" aria-live="polite">
+          <span>Illustrative difference</span><strong id="calc-value">₹50,00,000</strong>
+          <p>Annual expenses × years + liabilities − listed resources, with a minimum result of zero. Excludes
+            inflation, taxes, investment returns and other possible needs.</p></div>
+      </div>
+    </div>
+    <h2 style="margin-top:35px">Insurance FAQs</h2>
+    <details class="details">
+      <summary>What is a premium?</summary>
+      <p>The amount paid for insurance coverage, as specified by the policy.</p></details>
+    <details class="details">
+      <summary>What is a deductible?</summary>
+      <p>The amount that an insured person may need to bear before certain cover applies, as defined by the policy.</p>
+    </details>
+    <details class="details">
+      <summary>What is a waiting period?</summary>
+      <p>A specified period during which certain coverage or benefits may not apply.</p></details>
+    <details class="details">
+      <summary>What is an exclusion?</summary>
+      <p>A circumstance, event or expense that the policy does not cover.</p></details>
+    <details class="details">
+      <summary>What is a sum insured?</summary>
+      <p>The amount of insurance coverage available as stated in a policy, subject to its terms and limits.</p>
+    </details>
+  </div>
+</section>
+

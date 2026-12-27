@@ -1,0 +1,38 @@
+<div class="utility">
+  <div class="container utility-inner">
+    <span>Vedavaag Financial Insurance Broking Services Pvt. Ltd. (VIBS) <span class="registration-note">Direct Insurance Broker.</span></span>
+    <div class="utility-contact">
+      <a href="<%= contact_path %>"><span data-icon="phone"></span><span class="pending"><b>+919949033124</b></span></a>
+      <a href="<%= contact_path %>"><span data-icon="mail"></span><span class="pending"><b>support@vedavaagibs.com</b></span></a>
+    </div>
+  </div>
+</div>
+<header class="header">
+  <div class="container header-inner">
+    <a class="brand" href="<%= root_path %>" aria-label="Vedavaag home">
+      <%= image_tag "logo.png", alt: "Vedavaag Insurance", class: "brand-logo" %>
+    </a>
+    <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+    <nav id="navigation" aria-label="Main navigation">
+      <a href="<%= root_path %>" data-nav="home" <%= 'aria-current="page"'.html_safe if @page == "home" %>>Home</a>
+      <a href="<%= about_path %>" data-nav="about" <%= 'aria-current="page"'.html_safe if @page == "about" %>>About us</a>
+      <div class="nav-group">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="insurance-menu">Insurance
+          <span data-icon="chevron"></span></button>
+        <div class="dropdown" id="insurance-menu" hidden>
+          <a href="<%= general_insurance_path %>">General insurance</a>
+          <a href="<%= health_insurance_path %>">Health insurance</a>
+          <a href="<%= life_insurance_path %>">Life insurance</a>
+        </div>
+      </div>
+      <a href="<%= services_path %>" data-nav="services" <%= 'aria-current="page"'.html_safe if @page == "services" %>>Services</a>
+      <a href="<%= claims_path %>" data-nav="claims" <%= 'aria-current="page"'.html_safe if @page == "claims" %>>Claims</a>
+      <a href="<%= partners_path %>" data-nav="partners" <%= 'aria-current="page"'.html_safe if @page == "partners" %>>Partners</a>
+      <a href="<%= compliance_path %>" data-nav="compliance" <%= 'aria-current="page"'.html_safe if @page == "compliance" %>>Compliance</a>
+      <a href="<%= careers_path %>" data-nav="careers" <%= 'aria-current="page"'.html_safe if @page == "careers" %>>Careers</a>
+      <a href="<%= contact_path %>" data-nav="contact" <%= 'aria-current="page"'.html_safe if @page == "contact" %>>Contact</a>
+      <a class="button small header-cta" href="<%= contact_path %>">Get a Quote</a>
+    </nav>
+  </div>
+</header>
+

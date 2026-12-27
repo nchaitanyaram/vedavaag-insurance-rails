@@ -1,0 +1,60 @@
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand footer-brand" href="<%= root_path %>" aria-label="Vedavaag home">
+        <%= image_tag "logo-white-1.png", alt: "Vedavaag Insurance", class: "footer-logo" %>
+      </a>
+
+      <p class="muted-light">
+        Vedavaag Financial Insurance Broking Services Pvt. Ltd.<br/>
+        Protecting what matters. Securing your tomorrow.
+      </p>
+
+      <div class="footer-irdai">
+        <a href="https://irdai.gov.in/" target="_blank" rel="noopener noreferrer">
+          <%= image_tag "irdai.png", alt: "IRDAI", class: "irdai-logo" %>
+        </a>
+      </div>
+    </div>
+
+    <div>
+      <h3>Insurance</h3>
+      <a href="<%= general_insurance_path %>">General insurance</a>
+      <a href="<%= health_insurance_path %>">Health insurance</a>
+      <a href="<%= life_insurance_path %>">Life insurance</a>
+    </div>
+
+    <div>
+      <h3>Company</h3>
+      <a href="<%= about_path %>">About Us</a>
+      <a href="<%= services_path %>">Our services</a>
+      <a href="<%= partners_path %>">Insurer partners</a>
+      <a href="<%= careers_path %>">Careers</a>
+      <a href="<%= contact_path %>">Contact us</a>
+    </div>
+
+    <div>
+      <h3>Compliance</h3>
+      <a href="<%= compliance_path %>">Compliance &amp; Disclosures</a>
+      <a href="<%= grievance_path %>">Grievance redressal</a>
+      <a href="<%= privacy_path %>">Privacy policy</a>
+      <a href="<%= terms_path %>">Terms of use</a>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>
+      <strong>Disclaimer:</strong> Insurance products are subject to the respective
+      insurer’s eligibility, underwriting, terms, conditions and exclusions.
+      Vedavaag Financial Insurance Broking Services Private Limited (VIBS) acts
+      as an intermediary, not an insurer. Read the policy wording and sales
+      brochure before purchasing. The use of images and brands are only for
+      the purpose of indication and illustration. VIBS claims no rights on the
+      IP rights of any third parties.
+    </p>
+
+    <span>
+      © <%= Time.current.year %> Vedavaag Financial Insurance Broking Services Pvt. Ltd.
+    </span>
+  </div>
+</footer>

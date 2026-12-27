@@ -1,0 +1,37 @@
+<div class="panel quote-panel" id="quote-form">
+  <h3>Get a Quote / Talk to an Advisor</h3>
+  <p>Share a few details and a VIBS advisor will help you compare options across insurers.</p>
+
+  <%= form_with scope: :enquiry, url: enquiries_path, method: :post, local: true, class: "enquiry-form", data: { turbo: false } do |f| %>
+    <%= hidden_field_tag :return_to, @page %>
+    <div class="field">
+      <%= f.label :name, "Full name *", for: "name" %>
+      <%= f.text_field :name, id: "name", placeholder: "Your name", autocomplete: "name", maxlength: 100, required: true %>
+    </div>
+    <div class="field">
+      <%= f.label :phone, "Phone / WhatsApp *", for: "phone" %>
+      <%= f.telephone_field :phone, id: "phone", placeholder: "+91 ...", autocomplete: "tel", inputmode: "tel", minlength: 7, maxlength: 20, pattern: "[+0-9 ]{7,20}", required: true %>
+    </div>
+    <div class="field">
+      <%= f.label :email, "Email", for: "email" %>
+      <%= f.email_field :email, id: "email", placeholder: "you@example.com", autocomplete: "email", maxlength: 150 %>
+    </div>
+    <div class="field">
+      <%= f.label :interest, "I am interested in", for: "interest" %>
+      <%= f.select :interest, Enquiry::INTERESTS, { selected: interest }, id: "interest" %>
+    </div>
+    <div class="field">
+      <%= f.label :message, "Message", for: "message" %>
+      <%= f.text_area :message, id: "message", rows: 3, maxlength: 1000, placeholder: "Tell us what you want to protect — family, health, vehicle, business..." %>
+    </div>
+    <%= f.submit "Request a callback", class: "button" %>
+    <p class="fine-print">
+      By submitting form, I agree to the Privacy Policy and Terms and Conditions and consent to being contacted by Vedavaag regarding services, and customer support.
+    </p>
+    <% if flash[:enquiry_notice] %>
+      <div class="form-status" role="status" aria-live="polite"><%= flash[:enquiry_notice] %></div>
+    <% elsif flash[:enquiry_error] %>
+      <div class="form-status form-error" role="alert"><%= flash[:enquiry_error] %></div>
+    <% end %>
+  <% end %>
+</div>
